@@ -1,0 +1,7 @@
+﻿Category,Count,Denominator,Percentage,Source_column,Source_rows
+Corpse levels,17,35,48.6,I,R7;R8;R13;R14;R15;R18;R19;R20;R23;R30;R32;R36;R42;R43;R45;R53;R54
+Spikes levels,7,35,20.0,I,R3;R11;R17;R26;R34;R44;R49
+Tutorial,4,35,11.4,I,R22;R27;R28;R37
+Reverse-control levels,3,35,8.6,I,R25;R55;R58
+Initiation levels,2,35,5.7,I,R9;R51
+Slow levels,2,35,5.7,I,R6;R46

@@ -3,14 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Playtest Analytics</title>
-  <link rel="stylesheet" href="styles.css?v=survey-20261110">
-  <script src="analytics.js?v=survey-20261110" defer></script>
-  <script src="sample-data.js?v=survey-20261110" defer></script>
-  <script src="firebase-reader.js?v=survey-20261110" defer></script>
-  <script src="survey-pipeline.js?v=survey-20261110" defer></script>
-  <script src="survey-data.js?v=survey-20261110" defer></script>
-  <script src="dashboard.js?v=survey-20261110" defer></script>
+  <title>Don't Laugh. You Won't Make It Either. — Playtest Analytics</title>
+  <link rel="stylesheet" href="styles.css?v=survey-20261201">
+  <script src="analytics.js?v=survey-20261201" defer></script>
+  <script src="sample-data.js?v=survey-20261201" defer></script>
+  <script src="firebase-reader.js?v=survey-20261201" defer></script>
+  <script src="survey-data.js?v=survey-20261201" defer></script>
+  <script src="dashboard.js?v=survey-20261201" defer></script>
 </head>
 <body>
   <main>
@@ -21,8 +20,6 @@
         <label class="button primary" for="file">Import JSON</label>
         <input id="file" class="file-input" type="file" accept=".json,application/json">
         <button id="example" type="button">Sample data</button>
-        <button id="votes" type="button">Import survey CSV</button>
-        <input id="votes-file" class="file-input" type="file" accept=".csv,text/csv,.json,application/json">
         <button id="clear" type="button" class="quiet">Clear</button>
       </div>
       <p id="message" role="status" aria-live="polite">Load or import data.</p>
@@ -43,8 +40,8 @@
     <section class="charts" aria-label="Four playtest charts">
       <article class="chart-panel"><div class="chart-title"><span class="number">01</span><h2>Deaths</h2></div><p id="death-description">Box plot · median label · completed visits</p><div id="death-chart" class="chart"></div></article>
       <article class="chart-panel"><div class="chart-title"><span class="number">02</span><h2>Completion time</h2></div><p>Box plot · median label · seconds</p><div id="time-chart" class="chart"></div></article>
-      <article class="chart-panel"><div class="chart-title"><span class="number">03</span><h2>Improvement priority</h2></div><p>Weighted score · #1 = 5 points · #2 = 3 points · #3 = 1 point</p><div id="dislike-chart" class="chart"></div></article>
-      <article class="chart-panel"><div class="chart-title"><span class="number">04</span><h2>Most liked</h2></div><p>Votes</p><div id="favorite-chart" class="chart"></div></article>
+      <article class="chart-panel"><div class="chart-title"><span class="number">03</span><h2>Where players wanted to give up</h2></div><p>35 eligible responses from 57 submissions · one category per response</p><div id="dislike-chart" class="chart"></div></article>
+      <article class="chart-panel"><div class="chart-title"><span class="number">04</span><h2>Learning through death</h2></div><p>57 responses · includes unable-to-judge / not-applicable answers</p><div id="favorite-chart" class="chart"></div></article>
     </section>
 
     <section class="details">
@@ -53,9 +50,10 @@
       <details class="data-notes"><summary>Data notes</summary>
         <p id="method">Completed visits only.</p>
         <p>Sessions count play sessions, which may include repeat players. Completion time uses the duration reported by the game.</p>
+        <p>Survey chart 03 excludes 15 responses with an unidentifiable level and 7 responses with no give-up point. Survey chart 04 displays all 57 responses, including 4 that could not be judged or were not applicable. Percentages use each chart's displayed-response denominator.</p>
       </details>
     </section>
-    <footer>Team-too-hard-to-get-a-name</footer>
+    <footer>Don't Laugh. You Won't Make It Either.</footer>
   </main>
 </body>
 </html>

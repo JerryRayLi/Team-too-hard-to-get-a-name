@@ -96,10 +96,42 @@
     entries.forEach((item, index) => {
       const x = center(index);
       if (item.value === null) { noSample(svg, x, bottom); return; }
-      const description = `${displayLevelName(item.level)}: ${format(item.value)} ${unit}${item.n === undefined ? '' : ', ' + item.n + ' samples'}`;
+      const valueLabel = item.valueLabel || format(item.value);
+      const description = `${displayLevelName(item.level)}: ${valueLabel} ${unit}${item.n === undefined ? '' : ', ' + item.n + ' samples'}`;
       if (item.value === 0) mark(svg, 'circle', { cx: x, cy: bottom, r: 3, class: 'bar' }, description);
       else mark(svg, 'rect', { x: x - barWidth / 2, y: y(item.value), width: barWidth, height: bottom - y(item.value), rx: 3, class: 'bar' }, description);
-      svg.append(svgElement('text', { x, y: y(item.value) - 10, 'text-anchor': 'middle', class: 'value-label' }, format(item.value)));
+      svg.append(svgElement('text', { x, y: y(item.value) - 10, 'text-anchor': 'middle', class: 'value-label' }, valueLabel));
+    });
+    $(id).replaceChildren(svg);
+  }
+  function drawHorizontalSurvey(id, entries, title, denominator) {
+    if (!entries.length) { empty(id, 'No survey data', 'No responses in this dataset.'); return; }
+    const width = 780, left = 220, right = 170, top = 20, rowHeight = 48;
+    const height = top + entries.length * rowHeight + 24;
+    const plotWidth = width - left - right;
+    const max = Math.max(1, ...entries.map(item => item.value));
+    const power = 10 ** Math.floor(Math.log10(max / 4));
+    const rough = max / 4 / power;
+    const step = Math.max(1, (rough <= 1 ? 1 : rough <= 2 ? 2 : rough <= 5 ? 5 : 10) * power);
+    const limit = Math.ceil(max / step) * step;
+    const x = value => left + value / limit * plotWidth;
+    const svg = svgElement('svg', { viewBox: `0 0 ${width} ${height}`, role: 'img', 'aria-label': title });
+    svg.style.minWidth = '620px';
+    svg.style.height = `${height}px`;
+    svg.append(svgElement('title', {}, title));
+    for (let tick = 0; tick <= limit; tick += step) {
+      const tickX = x(tick);
+      svg.append(svgElement('line', { x1: tickX, y1: top - 5, x2: tickX, y2: height - 18, class: tick === 0 ? 'baseline' : 'gridline' }));
+      svg.append(svgElement('text', { x: tickX, y: height - 3, 'text-anchor': 'middle', class: 'tick' }, format(tick, 0)));
+    }
+    entries.forEach((item, index) => {
+      const centerY = top + index * rowHeight + rowHeight / 2;
+      const barY = centerY - 11;
+      const percentage = item.value / denominator * 100;
+      const valueLabel = `${item.value}/${denominator} (${format(percentage, 1)}%)`;
+      svg.append(svgElement('text', { x: left - 14, y: centerY + 4, 'text-anchor': 'end', class: 'level-label' }, item.level));
+      mark(svg, 'rect', { x: left, y: barY, width: Math.max(2, x(item.value) - left), height: 22, rx: 3, class: 'bar' }, `${item.level}: ${valueLabel}`);
+      svg.append(svgElement('text', { x: x(item.value) + 10, y: centerY + 4, class: 'value-label' }, valueLabel));
     });
     $(id).replaceChildren(svg);
   }
@@ -159,13 +191,19 @@
     else if (version && preferences.version && preferences.version !== version) reason =
       `Survey responses are for version ${preferences.version}. Select that version.`;
     const charts = [
-      ['dislike-chart', 'dislikes', 'Improvement priority score', 'points'],
-      ['favorite-chart', 'favorites', 'Most liked', 'votes']
+      ['dislike-chart', 'dislikes', 'Levels where respondents most wanted to give up', 'responses', preferences && preferences.denominators && preferences.denominators.giveUp],
+      ['favorite-chart', 'favorites', 'Self-reported understanding through death', 'responses', preferences && preferences.denominators && preferences.denominators.learnThroughDeath]
     ];
-    for (const [id, field, title, unit] of charts) {
+    for (const [id, field, title, unit, denominator] of charts) {
       if (reason) { empty(id, 'No survey data', reason); continue; }
       const rows = preferences[field];
       if (!rows.some(row => row.votes > 0)) empty(id, 'No votes', 'No votes in this dataset.');
+      else if (denominator) drawHorizontalSurvey(
+        id,
+        rows.map(row => ({ level: row.level, value: row.votes })),
+        title,
+        denominator
+      );
       else draw(id, rows.map(row => ({ level: row.level, value: row.votes })), title, unit);
     }
   }
@@ -209,7 +247,6 @@
     const available = metrics.versions(next.events);
     data = next;
     isExample = options.example === true;
-    if (options.resetPreferences) preferences = null;
     const choices = available.map(value => {
       const option = document.createElement('option'); option.value = value; option.textContent = value; return option;
     });
@@ -232,6 +269,7 @@
     const next = metrics.normalizeVotes(payload);
     next.responseCount = Number.isInteger(payload.response_count) ? payload.response_count : null;
     next.rankWeights = payload.rank_weights || null;
+    next.denominators = payload.denominators || null;
     preferences = next;
     drawPreferences();
     message(next.responseCount === null ? 'Survey totals loaded.' : `${next.responseCount} survey responses loaded.`);
@@ -239,10 +277,10 @@
   }
   function clear() {
     if (databaseAbort) databaseAbort.abort();
-    data = metrics.normalize(null); preferences = null; isExample = false;
+    data = metrics.normalize(null); isExample = false;
     $('version').replaceChildren(new Option('No versions', '')); $('version').disabled = true;
     $('source').textContent = 'No data'; $('source').classList.remove('example');
-    $('file').value = ''; $('votes-file').value = '';
+    $('file').value = '';
     render(); message('Cleared.');
   }
   async function importFile(input, handler) {
@@ -277,20 +315,6 @@
     }
   }
   $('file').addEventListener('change', () => importFile($('file'), (payload, name) => setData(payload, { source: `Imported: ${name}`, resetPreferences: true })));
-  $('votes-file').addEventListener('change', async () => {
-    const input = $('votes-file'), file = input.files[0];
-    if (!file) return;
-    try {
-      const contents = await file.text();
-      const payload = file.name.toLowerCase().endsWith('.json')
-        ? JSON.parse(contents)
-        : window.SurveyPipeline.parseCsv(contents);
-      setPreferences(payload);
-    } catch (error) {
-      message(`Survey import failed: ${error instanceof SyntaxError ? 'Invalid JSON' : error.message}. Previous data kept.`, true);
-    } finally { input.value = ''; }
-  });
-  $('votes').addEventListener('click', () => $('votes-file').click());
   $('example').addEventListener('click', () => setData(window.TeammateExample, { example: true, resetPreferences: true }));
   $('clear').addEventListener('click', clear);
   $('database').addEventListener('click', readDatabase);

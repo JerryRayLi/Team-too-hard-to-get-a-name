@@ -285,7 +285,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6488784f9bfb2e5499fa199431aace40, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuController
-  gameTitle: Color Blind Troll
+  gameTitle: Don't Laugh. You Won't Make It Either.
   worlds:
   - worldName: TUTORIAL
     levels:
