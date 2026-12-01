@@ -110,11 +110,16 @@ public sealed class ReverseStatusVisual : MonoBehaviour
     private ParticleSystem CreateDizzyEffect()
     {
         GameObject effectObject = new GameObject("Reverse Dizzy Effect");
+        effectObject.SetActive(false);
         effectObject.layer = gameObject.layer;
         effectObject.transform.SetParent(transform, false);
         effectObject.transform.localPosition = effectOffset;
 
         ParticleSystem effect = effectObject.AddComponent<ParticleSystem>();
+        effect.Stop(
+            true,
+            ParticleSystemStopBehavior.StopEmittingAndClear
+        );
 
         ParticleSystem.MainModule main = effect.main;
         main.loop = true;
@@ -180,6 +185,7 @@ public sealed class ReverseStatusVisual : MonoBehaviour
             true,
             ParticleSystemStopBehavior.StopEmittingAndClear
         );
+        effectObject.SetActive(true);
         return effect;
     }
 }

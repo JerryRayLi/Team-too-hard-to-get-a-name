@@ -6,10 +6,10 @@ The dashboard reads the team's `analytics_events` format and provides four chart
 
 1. Deaths per completion by level, as a box plot, with a total-deaths bar view.
 2. Completion time by level, in seconds, as a box plot.
-3. Improvement priority by level, using survey ranks weighted #1 = 5, #2 = 3 and #3 = 1.
-4. Most-liked level vote totals.
+3. Levels where respondents most wanted to give up (35 eligible responses from 57 submissions).
+4. Self-reported understanding through death (all 57 responses, including 4 unable-to-judge or not-applicable answers).
 
-Use **Load database** to read the configured Firebase event collection, **Import JSON** for an exported snapshot, and **Import survey CSV** for a Google Forms response export. The checked-in `survey-data.js` snapshot loads automatically. **Sample data** loads the two records supplied by the team: Level03 has 6 deaths and a 48.37-second completion; Level04 was skipped. Samples are labeled on the page.
+Use **Load database** to read the configured Firebase event collection and **Import JSON** for an exported snapshot. The reviewed English survey aggregates in `survey-data.js` load automatically for charts 03 and 04. **Sample data** loads the two records supplied by the team: Level03 has 6 deaths and a 48.37-second completion; Level04 was skipped. Samples are labeled on the page.
 
 ## Connect data
 
@@ -25,23 +25,21 @@ PlaytestDashboard.setData(events, { source: 'Team analytics' });
 
 Call after the scripts load. Connection code can listen for `playtest-dashboard-ready`. For a child-added subscription, collect events by ID before passing the complete collection; this API does not append individual events.
 
-Preference totals have a separate input because `level_result` events contain no preference fields. Pass actual aggregated survey results in this shape, or import the equivalent JSON:
+Survey totals have a separate input because `level_result` events contain no survey-answer fields. Pass reviewed aggregates in this shape:
 
 ```js
 PlaytestDashboard.setPreferences({
-  game_version: '0.1.0',
-  favorites: [/* { level_name: 'Level03', votes: actualCount } */],
-  dislikes: [/* { level_name: 'Level04', votes: actualCount } */]
+  denominators: { giveUp: 35, learnThroughDeath: 57 },
+  dislikes: [/* give-up categories: { level_name, votes: responseCount } */],
+  favorites: [/* learning categories: { level_name, votes: responseCount } */]
 });
 ```
 
-Votes must be nonnegative integers. Duplicate level names are combined; the least-liked chart shows the three highest totals, with level-name ordering for ties. Preference versions must match the selected game version. Survey collection, ranking-to-score conversion, and duplicate-response handling belong to the data source.
+Counts must be nonnegative integers. Duplicate category names are combined. Percentages are calculated from each chart's eligible-response denominator.
 
-### Survey pipeline
+### Survey sources
 
-The survey chart pipeline expects the Google Forms response columns `[#1]`, `[#2]`, `[#3]`, and `Top 1 Favorite Level`. It assigns 5, 3, and 1 point respectively to the three improvement rankings, normalizes the survey's level labels to player-facing names, and counts one vote per favorite response. Download the linked response sheet as CSV and use **Import survey CSV** to refresh both survey charts. The import happens locally in the browser; open-text responses are not displayed or uploaded.
-
-`survey-data.js` is the reviewed 12-response snapshot exported on 2026-11-10. Replace that snapshot when publishing a newer fixed dashboard, or import a newer CSV during analysis.
+Chart 03 uses `source-data/01_give_up_levels_data.csv`: 35 eligible answers, after excluding 15 unidentifiable levels and 7 answers with no give-up point. Chart 04 combines `source-data/03_learning_through_death_data.csv` with the four source answers recorded in `source-data/excluded_responses_audit.csv` as unable to judge or not applicable, so all 57 Beta feedback submissions remain visible. Both charts use one category per displayed response.
 
 ## Calculation rules
 
@@ -55,7 +53,7 @@ The survey chart pipeline expects the Google Forms response columns `[#1]`, `[#2
 - Every sample is drawn as a point. Levels with fewer than 5 samples show points and the median only, because quartiles of so few values are not meaningful. The axis is scaled to the whiskers; outliers above it are pinned to the top edge with their value.
 - No valid samples are shown as **No sample**, rather than zero. Sessions may include repeat players. Duration uses the value reported by the game.
 - Personal-best flags do not filter the dataset. Replacing a snapshot does not add its counts again. Duplicate events with different IDs still require upstream deduplication.
-- Missing preference data is shown as an empty state. No player data or votes are invented.
+- Missing survey data is shown as an empty state. No player data or survey counts are invented.
 
 ## Files and checks
 

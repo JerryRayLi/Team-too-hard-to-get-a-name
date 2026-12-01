@@ -1,0 +1,44 @@
+﻿Chart_ID,Chart_title,Response_ID,Source_cell,Exclusion_reason,Original_response
+01,Levels Where Respondents Most Wanted to Give Up,R2,I2,Unidentifiable level,2.0
+01,Levels Where Respondents Most Wanted to Give Up,R4,I4,No give-up point reported,None.
+01,Levels Where Respondents Most Wanted to Give Up,R5,I5,Unidentifiable level,the one with the bridge that breaks i dont remember what it was called
+01,Levels Where Respondents Most Wanted to Give Up,R10,I10,Unidentifiable level,"I didnt keep track of the levels, the one with the honey"
+01,Levels Where Respondents Most Wanted to Give Up,R12,I12,Unidentifiable level,3rd level
+01,Levels Where Respondents Most Wanted to Give Up,R16,I16,No give-up point reported,no
+01,Levels Where Respondents Most Wanted to Give Up,R21,I21,No give-up point reported,Not currently
+01,Levels Where Respondents Most Wanted to Give Up,R24,I24,Unidentifiable level,The last one level.
+01,Levels Where Respondents Most Wanted to Give Up,R29,I29,Unidentifiable level,3.0
+01,Levels Where Respondents Most Wanted to Give Up,R31,I31,Unidentifiable level,Level 1
+01,Levels Where Respondents Most Wanted to Give Up,R33,I33,Unidentifiable level,level2
+01,Levels Where Respondents Most Wanted to Give Up,R35,I35,No give-up point reported,I never want to give up.
+01,Levels Where Respondents Most Wanted to Give Up,R38,I38,Unidentifiable level,color switch
+01,Levels Where Respondents Most Wanted to Give Up,R39,I39,Unidentifiable level,4.0
+01,Levels Where Respondents Most Wanted to Give Up,R40,I40,Unidentifiable level,Second level
+01,Levels Where Respondents Most Wanted to Give Up,R41,I41,No give-up point reported,"I wouldn't say there was one particular level where I wanted to give up. However, the levels where the obstacles required very precise and quick color switching were definitely more challenging."
+01,Levels Where Respondents Most Wanted to Give Up,R47,I47,Unidentifiable level,at the third level
+01,Levels Where Respondents Most Wanted to Give Up,R48,I48,No give-up point reported,I never want to give up
+01,Levels Where Respondents Most Wanted to Give Up,R50,I50,Unidentifiable level,3.0
+01,Levels Where Respondents Most Wanted to Give Up,R52,I52,Unidentifiable level,"One of the later rooms with the moving spikes and hidden platforms, where traps stack up."
+01,Levels Where Respondents Most Wanted to Give Up,R56,I56,No give-up point reported,"I only played the Tutorial level, so I didn't hit a give-up point yet. Nothing in the tutorial made me want to quit."
+01,Levels Where Respondents Most Wanted to Give Up,R57,I57,Unidentifiable level,3.0
+02,Positive Mentions: Mechanics and Experience,R10,D10,No positive content provided,to be honest i got nothing
+02,Positive Mentions: Mechanics and Experience,R11,D11,No positive content provided,not enjoyable but it weirdly pushes me to keep trying
+02,Positive Mentions: Mechanics and Experience,R34,D34,No positive content provided,None
+03,Self-Reported Understanding Through Death,R7,K7,Unable to judge / not applicable,I don't understand what this question is asking!
+03,Self-Reported Understanding Through Death,R28,K28,Unable to judge / not applicable,"Not really — I never died or reached the spikes, so I couldn't learn from death. The color idea was still clear from the K switch."
+03,Self-Reported Understanding Through Death,R37,K37,Unable to judge / not applicable,maybe
+03,Self-Reported Understanding Through Death,R56,K56,Unable to judge / not applicable,"I didn't die during the tutorial, so I can't fully judge, but the switch-color mechanic was understandable just by experimenting. On harder levels a brief hint alongside the deaths would probably help confirm it."
+04,Unclear or Frustrating Aspects,R5,E5,Self-reported skill limits / discovery challenge,"It makes sense to me, I just wasn't the best platformer so thats on me. "
+04,Unclear or Frustrating Aspects,R11,E11,General frustration without specifics,rage baiting
+04,Unclear or Frustrating Aspects,R16,E16,No specific issue reported,N/A
+04,Unclear or Frustrating Aspects,R20,E20,No specific issue reported,None
+04,Unclear or Frustrating Aspects,R21,E21,No specific issue reported,N/A
+04,Unclear or Frustrating Aspects,R30,E30,No specific issue reported,Everything was very clear. 
+04,Unclear or Frustrating Aspects,R31,E31,Self-reported skill limits / discovery challenge,"Nothing is unclear, but discovering the hidden mechanics can be challenging, even though exploration is part of the experience."
+04,Unclear or Frustrating Aspects,R32,E32,No specific issue reported,N/A
+04,Unclear or Frustrating Aspects,R34,E34,General frustration without specifics,ALl about it
+04,Unclear or Frustrating Aspects,R40,E40,No specific issue reported,no frustrating parts.
+04,Unclear or Frustrating Aspects,R44,E44,No specific issue reported,"I didn't experience any frustrating or unclear moments. The mechanics were very straightforward, and the game was simple and easy to play. Everything was very clear."
+04,Unclear or Frustrating Aspects,R46,E46,No specific issue reported,NA
+04,Unclear or Frustrating Aspects,R48,E48,No specific issue reported,none in my opinion
+04,Unclear or Frustrating Aspects,R50,E50,No specific issue reported,None

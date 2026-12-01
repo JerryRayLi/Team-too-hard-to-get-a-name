@@ -60,7 +60,7 @@
       entry.setAttribute("aria-modal", "true");
       entry.setAttribute("aria-labelledby", "entry-title");
       entry.innerHTML = '<div class="entry-card">' +
-        '<p class="entry-eyebrow">COLOR BLIND TROLL</p>' +
+        '<p class="entry-eyebrow">Don\'t Laugh. You Won\'t Make It Either.</p>' +
         '<div class="entry-scene" aria-hidden="true"><i class="entry-platform entry-platform-blue"></i>' +
         '<i class="entry-player"></i><i class="entry-platform entry-platform-red"></i><i class="entry-door"></i></div>' +
         '<h1 id="entry-title">See the whole picture.</h1>' +

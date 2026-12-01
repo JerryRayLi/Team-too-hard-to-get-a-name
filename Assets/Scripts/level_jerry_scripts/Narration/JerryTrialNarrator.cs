@@ -24,6 +24,7 @@ public sealed class JerryTrialNarrator : MonoBehaviour
     private RectTransform panel;
     private Text caption;
     private RectTransform introduction;
+    private TrialNarrationCue? publishedUnifiedCue;
     private readonly Vector3[] corners = new Vector3[4];
 
     public static bool IsTrialScene(string sceneName) => TrialNarrationProfile.TryGet(sceneName, out _);
@@ -81,6 +82,7 @@ public sealed class JerryTrialNarrator : MonoBehaviour
             sequence = new TrialNarrationSequence(profile);
             levelDeaths = 0;
             lastGlobalDeaths = PlayerRespawn.DeathCount;
+            publishedUnifiedCue = null;
         }
         ObserveDeaths();
         sequence.Tick(0f, false, false, levelDeaths, true, false);
@@ -163,6 +165,22 @@ public sealed class JerryTrialNarrator : MonoBehaviour
         }
         sequence.Tick(dt, alive, stableTime >= .20f, levelDeaths, nearStart, progress);
         bool visible = Time.timeScale > 0f && sequence.CurrentCue.HasValue && (alive || sequence.IsDeathResponse);
+        bool unifiedDialogue = boundName != "BabyTutorial" &&
+            DeathTauntManager.SupportsTaunts(boundName);
+        if (!sequence.CurrentCue.HasValue)
+            publishedUnifiedCue = null;
+        if (visible && unifiedDialogue)
+        {
+            canvas.enabled = false;
+            if (publishedUnifiedCue != sequence.CurrentCue)
+            {
+                publishedUnifiedCue = sequence.CurrentCue;
+                SpikeChallengeDialogue.ShowHint(
+                    sequence.CurrentText,
+                    Mathf.Max(.1f, sequence.Duration - sequence.Age));
+            }
+            return;
+        }
         canvas.enabled = visible;
         if (!visible)
             return;

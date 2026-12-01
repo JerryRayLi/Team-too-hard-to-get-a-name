@@ -27,7 +27,7 @@ public class WorldData
 public class MainMenuController : MonoBehaviour
 {
     [Header("Game Settings")]
-    public string gameTitle = "Platformer Prototype";
+    public string gameTitle = "Don't Laugh. You Won't Make It Either.";
 
     [Header("World Settings")]
     public WorldData[] worlds = new WorldData[6];
