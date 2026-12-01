@@ -23,8 +23,8 @@ public static class LevelBackgroundTitle
         { "Level_Running_Door_1", "DOOR01" },
         { "Level_Running_Door_2", "DOOR02" },
         { "Level_Yulin_hidden1", "HIDDEN01" },
-        { "Level_Yulin_hidden2", "HIDDEN02" }
-        //{ "Level_Yulin_v1.1", "REVERSE" }
+        { "Level_Yulin_hidden2", "HIDDEN02" },
+        { "Level_Yulin_v1.1", "REVERSE" }
     };
 
     public static string GetDisplayTitle(string sceneName)
