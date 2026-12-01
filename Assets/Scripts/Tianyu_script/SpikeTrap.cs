@@ -3,6 +3,12 @@ using UnityEngine;
 
 public class SpikeTrap : MonoBehaviour
 {
+    public struct CheckpointState
+    {
+        public Vector3 localPosition;
+        public bool hasStartedUpwardFlight;
+    }
+
     public enum HorizontalDirection
     {
         Left,
@@ -64,6 +70,27 @@ public class SpikeTrap : MonoBehaviour
     private Vector3 hiddenLocalPosition;
     private Coroutine movementRoutine;
     private bool hasStartedUpwardFlight;
+
+    public CheckpointState CaptureCheckpointState()
+    {
+        return new CheckpointState
+        {
+            localPosition = transform.localPosition,
+            hasStartedUpwardFlight = hasStartedUpwardFlight
+        };
+    }
+
+    public void RestoreCheckpointState(CheckpointState state)
+    {
+        if (movementRoutine != null)
+        {
+            StopCoroutine(movementRoutine);
+            movementRoutine = null;
+        }
+
+        transform.localPosition = state.localPosition;
+        hasStartedUpwardFlight = state.hasStartedUpwardFlight;
+    }
 
     private void Awake()
     {

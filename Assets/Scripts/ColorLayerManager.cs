@@ -10,6 +10,17 @@ public class ColorLayerManager : MonoBehaviour
     public bool IsBlueActive => !redLayerActive;
     public bool IsBlueBackground => redLayerActive;
     public bool IsOrangeBackground => !redLayerActive;
+
+    public bool CaptureCheckpointState()
+    {
+        return redLayerActive;
+    }
+
+    public void RestoreCheckpointState(bool savedRedLayerActive)
+    {
+        redLayerActive = savedRedLayerActive;
+        ApplyLayer();
+    }
     private void Start()
     {
         ApplyLayer();

@@ -16,6 +16,7 @@ public class MovingPlatform : MonoBehaviour
 
     private Rigidbody2D rb;
     private Vector2 startPosition;
+    private float phaseOffset;
 
     private void Awake()
     {
@@ -25,8 +26,24 @@ public class MovingPlatform : MonoBehaviour
 
     private void FixedUpdate()
     {
-        float movement =
-            (Mathf.Sin(Time.time * speed) + 1f) * 0.5f;
+        MoveToPhase(Time.time * speed + phaseOffset);
+    }
+
+    public float CaptureCheckpointPhase()
+    {
+        return Time.time * speed + phaseOffset;
+    }
+
+    public void RestoreCheckpointPhase(float phase)
+    {
+        phaseOffset = phase - Time.time * speed;
+        MoveToPhase(phase);
+        Velocity = Vector2.zero;
+    }
+
+    private void MoveToPhase(float phase)
+    {
+        float movement = (Mathf.Sin(phase) + 1f) * 0.5f;
 
         Vector2 moveOffset = direction == MoveDirection.Horizontal
             ? Vector2.right * distance
@@ -34,7 +51,9 @@ public class MovingPlatform : MonoBehaviour
 
         Vector2 target = startPosition + moveOffset * movement;
 
-        Velocity = (target - rb.position) / Time.fixedDeltaTime;
+        Velocity = Time.fixedDeltaTime > 0f
+            ? (target - rb.position) / Time.fixedDeltaTime
+            : Vector2.zero;
 
         rb.MovePosition(target);
     }
