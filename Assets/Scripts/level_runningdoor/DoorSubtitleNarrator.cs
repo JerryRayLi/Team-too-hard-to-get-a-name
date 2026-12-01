@@ -35,6 +35,7 @@ public sealed class DoorSubtitleNarrator : MonoBehaviour
     private CanvasGroup group;
     private RectTransform panel, marker;
     private Text caption, markerText;
+    private string publishedUnifiedCue;
 
     public static bool OwnsTauntText(string name) =>
         instance != null && instance.isActiveAndEnabled &&
@@ -216,7 +217,13 @@ public sealed class DoorSubtitleNarrator : MonoBehaviour
         }
         canvas.enabled = current != null;
         if (current == null) return;
-        caption.text = current.text;
+        if (publishedUnifiedCue != current.key)
+        {
+            publishedUnifiedCue = current.key;
+            SpikeChallengeDialogue.ShowHint(
+                current.text,
+                Mathf.Max(.1f, current.duration - age));
+        }
         group.alpha = Mathf.Min(Mathf.Clamp01(age / .15f),
             Mathf.Clamp01((current.duration - age) / .25f));
         UpdateLayout();
@@ -266,6 +273,9 @@ public sealed class DoorSubtitleNarrator : MonoBehaviour
         panel = Panel(owner.transform, "Office broadcast", out caption);
         panel.anchorMin = panel.anchorMax = new Vector2(.5f,0f);
         panel.pivot = new Vector2(.5f,0f);
+        // Context text is rendered by the shared portrait dialogue presenter.
+        // Keep this Canvas only for the small world-space mechanic marker.
+        panel.gameObject.SetActive(false);
         caption.fontSize = 27;
         marker = Panel(owner.transform, "Mechanic location", out markerText);
         marker.anchorMin = marker.anchorMax = Vector2.zero;

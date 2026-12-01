@@ -5,7 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class PlayerRespawn : MonoBehaviour
 {
-    private const string ReverseSceneName = "Level_Yulin_v1.1";
+    private const string ReverseScenePrefix = "Level_Yulin";
     private const string FallbackEffectsResource = "JerryRespawnEffects";
 
     public static int DeathCount { get; private set; }
@@ -41,10 +41,11 @@ public class PlayerRespawn : MonoBehaviour
             respawnParticles = FindChildParticleSystem("RespawnParticle");
         }
 
-        if (SceneManager.GetActiveScene().name == ReverseSceneName &&
+        string sceneName = SceneManager.GetActiveScene().name;
+        if (sceneName.StartsWith(ReverseScenePrefix) &&
             (deathParticles == null || respawnParticles == null))
         {
-            AddFallbackRespawnEffects();
+            AddFallbackRespawnEffects(sceneName);
         }
     }
 
@@ -149,7 +150,7 @@ public class PlayerRespawn : MonoBehaviour
         return null;
     }
 
-    private void AddFallbackRespawnEffects()
+    private void AddFallbackRespawnEffects(string sceneName)
     {
         GameObject effectsPrefab =
             Resources.Load<GameObject>(FallbackEffectsResource);
@@ -158,7 +159,7 @@ public class PlayerRespawn : MonoBehaviour
         {
             Debug.LogWarning(
                 $"PlayerRespawn could not load {FallbackEffectsResource} " +
-                $"for {ReverseSceneName}."
+                $"for {sceneName}."
             );
             return;
         }

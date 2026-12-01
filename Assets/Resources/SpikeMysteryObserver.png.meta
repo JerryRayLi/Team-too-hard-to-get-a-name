@@ -1,0 +1,1300 @@
+fileFormatVersion: 2
+guid: 2c0f281a69dac4ccd8069f6478a7a705
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4231569709652008207
+    second: SpikeMysteryObserver_0
+  - first:
+      213: -8444913807957150791
+    second: SpikeMysteryObserver_1
+  - first:
+      213: -4856896951831535560
+    second: SpikeMysteryObserver_2
+  - first:
+      213: 7977075154744136233
+    second: SpikeMysteryObserver_3
+  - first:
+      213: 5121547431259764967
+    second: SpikeMysteryObserver_4
+  - first:
+      213: -8289366938639519393
+    second: SpikeMysteryObserver_5
+  - first:
+      213: -9081230551054603141
+    second: SpikeMysteryObserver_6
+  - first:
+      213: -1997637720238284227
+    second: SpikeMysteryObserver_7
+  - first:
+      213: -3842335989742494668
+    second: SpikeMysteryObserver_8
+  - first:
+      213: -1457759802899117432
+    second: SpikeMysteryObserver_9
+  - first:
+      213: -3441358905876989024
+    second: SpikeMysteryObserver_10
+  - first:
+      213: 6242633716299809208
+    second: SpikeMysteryObserver_11
+  - first:
+      213: -1039346578958545156
+    second: SpikeMysteryObserver_12
+  - first:
+      213: 240891923975608211
+    second: SpikeMysteryObserver_13
+  - first:
+      213: 3794186148254336623
+    second: SpikeMysteryObserver_14
+  - first:
+      213: -7310833257760202414
+    second: SpikeMysteryObserver_15
+  - first:
+      213: -3648553033598522678
+    second: SpikeMysteryObserver_16
+  - first:
+      213: 1678423927001793381
+    second: SpikeMysteryObserver_17
+  - first:
+      213: -2849528906671547718
+    second: SpikeMysteryObserver_18
+  - first:
+      213: -7864520614390527305
+    second: SpikeMysteryObserver_19
+  - first:
+      213: 1569856156025415985
+    second: SpikeMysteryObserver_20
+  - first:
+      213: -5593376719493779232
+    second: SpikeMysteryObserver_21
+  - first:
+      213: 8950600921713694430
+    second: SpikeMysteryObserver_22
+  - first:
+      213: -1281738811833854162
+    second: SpikeMysteryObserver_23
+  - first:
+      213: -2807906875883332638
+    second: SpikeMysteryObserver_24
+  - first:
+      213: -436842456828946243
+    second: SpikeMysteryObserver_25
+  - first:
+      213: -6440876794744972257
+    second: SpikeMysteryObserver_26
+  - first:
+      213: -6972204742672754714
+    second: SpikeMysteryObserver_27
+  - first:
+      213: 9043932410060904839
+    second: SpikeMysteryObserver_28
+  - first:
+      213: 482679070615871887
+    second: SpikeMysteryObserver_29
+  - first:
+      213: 1969839667187402383
+    second: SpikeMysteryObserver_30
+  - first:
+      213: -7655540061176277124
+    second: SpikeMysteryObserver_31
+  - first:
+      213: -6859977241465075041
+    second: SpikeMysteryObserver_32
+  - first:
+      213: 2985626852134263903
+    second: SpikeMysteryObserver_33
+  - first:
+      213: 5101075262224408134
+    second: SpikeMysteryObserver_34
+  - first:
+      213: 2208239727602920698
+    second: SpikeMysteryObserver_35
+  - first:
+      213: -9142981567343270258
+    second: SpikeMysteryObserver_36
+  - first:
+      213: 6786029617228208618
+    second: SpikeMysteryObserver_37
+  - first:
+      213: 4160353558710334607
+    second: SpikeMysteryObserver_38
+  - first:
+      213: 6669242700949942038
+    second: SpikeMysteryObserver_39
+  - first:
+      213: 4230188822443403222
+    second: SpikeMysteryObserver_40
+  - first:
+      213: 343091156457030612
+    second: SpikeMysteryObserver_41
+  - first:
+      213: 591055306712952846
+    second: SpikeMysteryObserver_42
+  - first:
+      213: 4859901720831635997
+    second: SpikeMysteryObserver_43
+  - first:
+      213: -3858797243558404583
+    second: SpikeMysteryObserver_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1249
+        height: 1234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2a3e5d4c17645c0800000000000000
+      internalID: -4231569709652008207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_1
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1130
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b33ced72a3adca80800000000000000
+      internalID: -8444913807957150791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_2
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1127
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830676b84f5d89cb0800000000000000
+      internalID: -4856896951831535560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_3
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1114
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9225e11c69344be60800000000000000
+      internalID: 7977075154744136233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_4
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 931
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e87d8ce044631740800000000000000
+      internalID: 5121547431259764967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_5
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 848
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f51368130b046fc80800000000000000
+      internalID: -8289366938639519393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_6
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 779
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c27f0adecf8f180800000000000000
+      internalID: -9081230551054603141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_7
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 783
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32a64fc317f644e0800000000000000
+      internalID: -1997637720238284227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_8
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 773
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c13bf56c74daac0800000000000000
+      internalID: -3842335989742494668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_9
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 747
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88aca5cce2ff4cbe0800000000000000
+      internalID: -1457759802899117432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_10
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 745
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab3396ee46dd30d0800000000000000
+      internalID: -3441358905876989024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_11
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 722
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b14de24a4a42a650800000000000000
+      internalID: 6242633716299809208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_12
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 658
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe88aa0bcf7391f0800000000000000
+      internalID: -1039346578958545156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_13
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 613
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39793d5bde1d75300800000000000000
+      internalID: 240891923975608211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_14
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 628
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66486a0338a7a430800000000000000
+      internalID: 3794186148254336623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_15
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 602
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2516713f2e3ba8a90800000000000000
+      internalID: -7310833257760202414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_16
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 584
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acaaf28c85cbd5dc0800000000000000
+      internalID: -3648553033598522678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_17
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 576
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563457f3ba5fa4710800000000000000
+      internalID: 1678423927001793381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_18
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 552
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba92ac8e807478d0800000000000000
+      internalID: -2849528906671547718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_19
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 439
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba04825b2c9bd290800000000000000
+      internalID: -7864520614390527305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_20
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 416
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139ea504bdf39c510800000000000000
+      internalID: 1569856156025415985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_21
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 383
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e032a332855062b0800000000000000
+      internalID: -5593376719493779232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_22
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 359
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed65701bd1ce63c70800000000000000
+      internalID: 8950600921713694430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_23
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 343
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27dfc17759563ee0800000000000000
+      internalID: -1281738811833854162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_24
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 355
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ebd894c29f4809d0800000000000000
+      internalID: -2807906875883332638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_25
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 296
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8d6e9991600f9f0800000000000000
+      internalID: -436842456828946243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_26
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 282
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c5b2f2ea86d96a0800000000000000
+      internalID: -6440876794744972257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_27
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 117
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e752b31ab0cd3f90800000000000000
+      internalID: -6972204742672754714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_28
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 124
+        width: 327
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78992523c90828d70800000000000000
+      internalID: 9043932410060904839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_29
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 117
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f812390be02d2b600800000000000000
+      internalID: 482679070615871887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_30
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 111
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86cd2b9db6465b10800000000000000
+      internalID: 1969839667187402383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_31
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 81
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77d0d900ee02c590800000000000000
+      internalID: -7655540061176277124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_32
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 81
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ac53b6b077cc0a0800000000000000
+      internalID: -6859977241465075041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_33
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 79
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c9451bdc31f6920800000000000000
+      internalID: 2985626852134263903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_34
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 81
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e1b61ace8aac640800000000000000
+      internalID: 5101075262224408134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_35
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 41
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc6dae155e35ae10800000000000000
+      internalID: 2208239727602920698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_36
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 31
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e866f82c4ba9d1180800000000000000
+      internalID: -9142981567343270258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_37
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 47
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9da22abf1dc2e50800000000000000
+      internalID: 6786029617228208618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_38
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 47
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8436f6e48b8cb930800000000000000
+      internalID: 4160353558710334607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_39
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 39
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61fecfeb6e8ed8c50800000000000000
+      internalID: 6669242700949942038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_40
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 39
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7219e4256a4ba30800000000000000
+      internalID: 4230188822443403222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_41
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 37
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3033ac697e2c400800000000000000
+      internalID: 343091156457030612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_42
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 35
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e003c3f7ba9d33800800000000000000
+      internalID: 591055306712952846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_43
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12ba71cdd6d17340800000000000000
+      internalID: 4859901720831635997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpikeMysteryObserver_44
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 13
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ed17d0a5cc27ac0800000000000000
+      internalID: -3858797243558404583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpikeMysteryObserver_0: -4231569709652008207
+      SpikeMysteryObserver_1: -8444913807957150791
+      SpikeMysteryObserver_10: -3441358905876989024
+      SpikeMysteryObserver_11: 6242633716299809208
+      SpikeMysteryObserver_12: -1039346578958545156
+      SpikeMysteryObserver_13: 240891923975608211
+      SpikeMysteryObserver_14: 3794186148254336623
+      SpikeMysteryObserver_15: -7310833257760202414
+      SpikeMysteryObserver_16: -3648553033598522678
+      SpikeMysteryObserver_17: 1678423927001793381
+      SpikeMysteryObserver_18: -2849528906671547718
+      SpikeMysteryObserver_19: -7864520614390527305
+      SpikeMysteryObserver_2: -4856896951831535560
+      SpikeMysteryObserver_20: 1569856156025415985
+      SpikeMysteryObserver_21: -5593376719493779232
+      SpikeMysteryObserver_22: 8950600921713694430
+      SpikeMysteryObserver_23: -1281738811833854162
+      SpikeMysteryObserver_24: -2807906875883332638
+      SpikeMysteryObserver_25: -436842456828946243
+      SpikeMysteryObserver_26: -6440876794744972257
+      SpikeMysteryObserver_27: -6972204742672754714
+      SpikeMysteryObserver_28: 9043932410060904839
+      SpikeMysteryObserver_29: 482679070615871887
+      SpikeMysteryObserver_3: 7977075154744136233
+      SpikeMysteryObserver_30: 1969839667187402383
+      SpikeMysteryObserver_31: -7655540061176277124
+      SpikeMysteryObserver_32: -6859977241465075041
+      SpikeMysteryObserver_33: 2985626852134263903
+      SpikeMysteryObserver_34: 5101075262224408134
+      SpikeMysteryObserver_35: 2208239727602920698
+      SpikeMysteryObserver_36: -9142981567343270258
+      SpikeMysteryObserver_37: 6786029617228208618
+      SpikeMysteryObserver_38: 4160353558710334607
+      SpikeMysteryObserver_39: 6669242700949942038
+      SpikeMysteryObserver_4: 5121547431259764967
+      SpikeMysteryObserver_40: 4230188822443403222
+      SpikeMysteryObserver_41: 343091156457030612
+      SpikeMysteryObserver_42: 591055306712952846
+      SpikeMysteryObserver_43: 4859901720831635997
+      SpikeMysteryObserver_44: -3858797243558404583
+      SpikeMysteryObserver_5: -8289366938639519393
+      SpikeMysteryObserver_6: -9081230551054603141
+      SpikeMysteryObserver_7: -1997637720238284227
+      SpikeMysteryObserver_8: -3842335989742494668
+      SpikeMysteryObserver_9: -1457759802899117432
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
