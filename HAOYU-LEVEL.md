@@ -6,7 +6,7 @@ Controls: A/D move, Space jump, R restart. Reach the green exit. The level inclu
 
 ## Build for the browser
 
-Install the matching WebGL Build Support module. Select **Build > Haoyu WebGL** in the Editor, or run Unity in batch mode with `-buildTarget WebGL -executeMethod BuildHaoyuWeb.Build`. The script builds only this scene into `Builds/HaoyuWeb`; set the `HAOYU_WEB_OUTPUT` environment variable to change the output folder. It uses Gzip compression with decompression fallback for static hosting.
+The level ships in the team build: use **Build > Gold WebGL for GitHub Pages** (`BuildGoldPages`). The old Haoyu-only build script was removed because it renamed the whole project.
 
 ## Credits
 
@@ -34,6 +34,14 @@ SLOW 2 keeps SLOW 1's empty floor and hidden traps, and each trap answers the ha
 The camera is zoomed out (`FinalFixedCamera.orthographicSize` 11; SLOW 1 keeps 9) so the traps have room between them. In both SLOW levels the camera now fills the screen instead of drawing black bars: it always shows at least the 16:9 view and zooms out on narrower screens.
 
 New scripts: `FinalLandingCrack`, `FinalSlowFallZone`, `FinalTimedSpikeTrigger`, `FinalDustMotes`. `FinalLevelPlayerController.MarkSlowFall` softens only the descent, so jumps keep their height. `FinalLevelManager` resets every mechanic of each type in the scene, and both SLOW levels now draw their header with the shared `GameHUD.DrawHeader`. `HaoyuTianyu.SpikeTrap` gains optional `retractWarning`, `retractShake` and `retractDuration` for automatic retracts; their defaults keep SLOW 1 unchanged.
+
+## Colour switch
+
+Both SLOW levels use the team `ColorLayerManager` (Shift / K / right click) and each uses it twice. In SLOW 1, switching to the red background marks the collapsing ground and the weight brick with yellow-and-black hazard stripes (`FinalColorReveal`); the chaser wall is yellow so it stays visible on both backgrounds. In SLOW 2, the slow-fall zone and its dust exist only on the blue layer, so the pit is crossed in blue, and the exit exists only on the red layer, so the player switches back to finish. A jump buffered just before landing no longer fires off the cracked floor when the fall breaks it.
+
+## Art
+
+Both SLOW levels use a clockwork-workshop look from `SlowLevelArt` and `SlowWorkshopBackdrop`, which `FinalLevelManager` adds at runtime. Solid ground gets wooden planks with a brass top edge. The exit becomes a wooden door with a green window and a clock above it. The backdrop (`SlowWorkshopBackdrop`) is a workshop wall: striped wallpaper in a darker, greyer version of the team blue or red, three ceiling lamps whose light takes the active colour, brass pipes, a shelf, a pendulum clock, turning gears, wooden wainscoting down to the floor and a dark gear pit below it. The wall and lamp light change with the colour switch; wood and brass stay the same. The art is decorative only. Every ground tile, the trap tiles included, gets the same planks on a shared world grid, so the traps still only show once the background turns red. A collapsed or broken tile takes its planks with it, and a triggered weight brick shows its own colour.
 
 ## Verification
 

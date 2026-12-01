@@ -14,12 +14,6 @@ public class GameHUD : MonoBehaviour
             string level = gameObject.scene.name;
             string extra = GetExtraControls(level);
             hints = CreateControls(transform, extra, showMenu: true);
-            if (level == "Level01")
-            {
-                AddHint(hints.transform, "Introduction", new Vector2(0.5f, 0),
-                    new Vector2(0, 28), new Vector2(930, 140), 46, TextAnchor.MiddleCenter,
-                    "This game teaches through failure.\nObserve, die, adapt.");
-            }
         }
 
         hints.SetActive(true);
@@ -34,7 +28,7 @@ public class GameHUD : MonoBehaviour
     }
 
     internal const string ColorControls = "Switch color: <b>Shift / K / Right Click</b>";
-    internal const string CorpseControls = "Release Corpse: <b>E</b>";
+    internal const string CorpseControls = "Release ALL corpses in range: <b>E</b>";
 
     // Use the same reference size for Canvas text and IMGUI headers/labels.
     internal static float UiScale => Mathf.Max(0.1f,
@@ -43,9 +37,9 @@ public class GameHUD : MonoBehaviour
 
     internal static string GetExtraControls(string level)
     {
-        if (level == "Level01" || level == "level_j1")
+        if (level == "Level01")
             return null;
-        return level == "level_j2" || level == "level_j3"
+        return level == "level_j1.5" || level == "level_j2" || level == "level_j3"
             ? CorpseControls + "\n" + ColorControls : ColorControls;
     }
 
