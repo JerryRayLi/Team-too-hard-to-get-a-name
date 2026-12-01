@@ -1,10 +1,14 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.UI;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class GameHUD : MonoBehaviour
 {
+    private const string BabyTutorialScene = "BabyTutorial";
+    private static Sprite instructionButtonSprite;
     private GameObject hints;
 
     private void OnEnable()
@@ -37,8 +41,6 @@ public class GameHUD : MonoBehaviour
 
     internal static string GetExtraControls(string level)
     {
-        if (level == "Level01")
-            return null;
         return level == "level_j1.5" || level == "level_j2" || level == "level_j3"
             ? CorpseControls + "\n" + ColorControls : ColorControls;
     }
@@ -53,9 +55,17 @@ public class GameHUD : MonoBehaviour
                 if (canvas.name == "Gameplay Hints")
                     return canvas.gameObject;
 
-        GameObject hints = new GameObject("Gameplay Hints", typeof(Canvas), typeof(CanvasScaler));
+        GameObject hints = new GameObject(
+            "Gameplay Hints",
+            typeof(Canvas),
+            typeof(CanvasScaler),
+            typeof(GraphicRaycaster)
+        );
         hints.transform.SetParent(owner, false);
-        hints.GetComponent<Canvas>().renderMode = RenderMode.ScreenSpaceOverlay;
+        Canvas hintsCanvas = hints.GetComponent<Canvas>();
+        hintsCanvas.renderMode = RenderMode.ScreenSpaceOverlay;
+        hintsCanvas.sortingOrder = 200;
+        EnsureEventSystem(scene);
 
         CanvasScaler scaler = hints.GetComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
@@ -73,10 +83,56 @@ public class GameHUD : MonoBehaviour
             controls += "\n" + extra;
         }
 
+        bool isBabyTutorial = scene.name == BabyTutorialScene;
+        if (isBabyTutorial)
+        {
+            controls += "\nClick <b>i</b> anytime to hide / show this panel";
+        }
+
         float height = 16f + 35f * controls.Split('\n').Length;
-        AddHint(hints.transform, "Controls", new Vector2(0, 1), new Vector2(16, -56),
-            new Vector2(550, height), 28, TextAnchor.UpperLeft, controls);
+        GameObject details = AddHint(
+            hints.transform,
+            "Controls",
+            new Vector2(0, 1),
+            new Vector2(82, -54),
+            new Vector2(550, height),
+            28,
+            TextAnchor.UpperLeft,
+            controls
+        );
+        GameplayInstructionsToggle toggle = AddInstructionToggle(
+            hints.transform,
+            details,
+            startsExpanded: false
+        );
+
+        if (isBabyTutorial)
+        {
+            BabyInstructionTutorial tutorial =
+                hints.AddComponent<BabyInstructionTutorial>();
+            tutorial.Configure(toggle);
+        }
+
         return hints;
+    }
+
+    private static void EnsureEventSystem(Scene scene)
+    {
+        if (EventSystem.current != null ||
+            Object.FindFirstObjectByType<EventSystem>() != null)
+        {
+            return;
+        }
+
+        GameObject eventSystemObject = new GameObject(
+            "Gameplay UI EventSystem",
+            typeof(EventSystem),
+            typeof(InputSystemUIInputModule)
+        );
+        eventSystemObject
+            .GetComponent<InputSystemUIInputModule>()
+            .AssignDefaultActions();
+        SceneManager.MoveGameObjectToScene(eventSystemObject, scene);
     }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
@@ -110,7 +166,7 @@ public class GameHUD : MonoBehaviour
             SceneManager.MoveGameObjectToScene(hints, scene);
     }
 
-    private static void AddHint(Transform parent, string name, Vector2 anchor, Vector2 position,
+    private static GameObject AddHint(Transform parent, string name, Vector2 anchor, Vector2 position,
         Vector2 size, int fontSize, TextAnchor alignment, string message)
     {
         GameObject panel = new GameObject(name, typeof(Image));
@@ -142,6 +198,103 @@ public class GameHUD : MonoBehaviour
         text.raycastTarget = false;
         text.horizontalOverflow = HorizontalWrapMode.Wrap;
         text.text = message;
+        return panel;
+    }
+
+    private static GameplayInstructionsToggle AddInstructionToggle(
+        Transform parent,
+        GameObject details,
+        bool startsExpanded)
+    {
+        GameObject toggleObject = new GameObject(
+            "Instructions Toggle",
+            typeof(Image),
+            typeof(UnityEngine.UI.Button),
+            typeof(GameplayInstructionsToggle)
+        );
+        RectTransform toggleRect = (RectTransform)toggleObject.transform;
+        toggleRect.SetParent(parent, false);
+        toggleRect.anchorMin = new Vector2(0, 1);
+        toggleRect.anchorMax = new Vector2(0, 1);
+        toggleRect.pivot = new Vector2(0, 1);
+        toggleRect.anchoredPosition = new Vector2(16, -54);
+        toggleRect.sizeDelta = new Vector2(54, 54);
+
+        Image background = toggleObject.GetComponent<Image>();
+        background.sprite = GetInstructionButtonSprite();
+        background.color = new Color(0.05f, 0.09f, 0.11f, 0.88f);
+
+        UnityEngine.UI.Button button =
+            toggleObject.GetComponent<UnityEngine.UI.Button>();
+        button.targetGraphic = background;
+        UnityEngine.UI.Navigation navigation = button.navigation;
+        navigation.mode = UnityEngine.UI.Navigation.Mode.None;
+        button.navigation = navigation;
+
+        GameObject labelObject = new GameObject("Text", typeof(Text));
+        RectTransform labelRect = (RectTransform)labelObject.transform;
+        labelRect.SetParent(toggleRect, false);
+        labelRect.anchorMin = Vector2.zero;
+        labelRect.anchorMax = Vector2.one;
+        labelRect.offsetMin = new Vector2(0, 1);
+        labelRect.offsetMax = new Vector2(0, -1);
+
+        Text label = labelObject.GetComponent<Text>();
+        label.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        label.fontSize = 34;
+        label.fontStyle = FontStyle.Bold;
+        label.alignment = TextAnchor.MiddleCenter;
+        label.color = Color.white;
+        label.raycastTarget = false;
+        label.text = "i";
+
+        GameplayInstructionsToggle toggle =
+            toggleObject.GetComponent<GameplayInstructionsToggle>();
+        toggle.Configure(details, background, button, startsExpanded);
+        return toggle;
+    }
+
+    private static Sprite GetInstructionButtonSprite()
+    {
+        if (instructionButtonSprite != null)
+        {
+            return instructionButtonSprite;
+        }
+
+        const int size = 64;
+        Texture2D texture = new Texture2D(
+            size,
+            size,
+            TextureFormat.RGBA32,
+            mipChain: false
+        );
+        texture.name = "Runtime Instruction Button Circle";
+        texture.filterMode = FilterMode.Bilinear;
+        texture.wrapMode = TextureWrapMode.Clamp;
+
+        Color[] pixels = new Color[size * size];
+        Vector2 center = new Vector2((size - 1) * 0.5f, (size - 1) * 0.5f);
+        float radius = size * 0.48f;
+        for (int y = 0; y < size; y++)
+        {
+            for (int x = 0; x < size; x++)
+            {
+                float distance = Vector2.Distance(new Vector2(x, y), center);
+                float alpha = Mathf.Clamp01(radius - distance + 0.75f);
+                pixels[y * size + x] = new Color(1f, 1f, 1f, alpha);
+            }
+        }
+
+        texture.SetPixels(pixels);
+        texture.Apply(updateMipmaps: false, makeNoLongerReadable: true);
+        instructionButtonSprite = Sprite.Create(
+            texture,
+            new Rect(0, 0, size, size),
+            new Vector2(0.5f, 0.5f),
+            100f
+        );
+        instructionButtonSprite.name = "Runtime Instruction Button Circle";
+        return instructionButtonSprite;
     }
 
     private void Update()

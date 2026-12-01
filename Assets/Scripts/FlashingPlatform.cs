@@ -2,6 +2,19 @@ using UnityEngine;
 
 public class FlashingPlatform : MonoBehaviour
 {
+    public struct CheckpointState
+    {
+        public bool isFlashing;
+        public bool playerOnPlatform;
+        public bool hasTriggered;
+        public float elapsedTime;
+        public float flashTimer;
+        public float activeWarningDuration;
+        public bool hasFinishedWarning;
+        public bool rendererEnabled;
+        public bool colliderEnabled;
+    }
+
     [Header("Flashing")]
     [Min(0.1f)] public float warningDuration = 2f;
     [Tooltip("Extra warning time before this platform's first disappearance.")]
@@ -21,6 +34,42 @@ public class FlashingPlatform : MonoBehaviour
     private float flashTimer;
     private float activeWarningDuration;
     private bool hasFinishedWarning;
+
+    public CheckpointState CaptureCheckpointState()
+    {
+        return new CheckpointState
+        {
+            isFlashing = isFlashing,
+            playerOnPlatform = playerOnPlatform,
+            hasTriggered = hasTriggered,
+            elapsedTime = elapsedTime,
+            flashTimer = flashTimer,
+            activeWarningDuration = activeWarningDuration,
+            hasFinishedWarning = hasFinishedWarning,
+            rendererEnabled = spriteRenderer != null && spriteRenderer.enabled,
+            colliderEnabled = platformCollider != null && platformCollider.enabled
+        };
+    }
+
+    public void RestoreCheckpointState(CheckpointState state)
+    {
+        isFlashing = state.isFlashing;
+        playerOnPlatform = false;
+        hasTriggered = state.hasTriggered;
+        elapsedTime = state.elapsedTime;
+        flashTimer = state.flashTimer;
+        activeWarningDuration = state.activeWarningDuration;
+        hasFinishedWarning = state.hasFinishedWarning;
+
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.enabled = state.rendererEnabled;
+        }
+        if (platformCollider != null)
+        {
+            platformCollider.enabled = state.colliderEnabled;
+        }
+    }
 
     private void Awake()
     {

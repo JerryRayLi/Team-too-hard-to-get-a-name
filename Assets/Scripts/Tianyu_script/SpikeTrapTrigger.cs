@@ -20,6 +20,16 @@ public class SpikeTrapTrigger : MonoBehaviour
 
     private bool hasTriggered;
 
+    public bool CaptureCheckpointState()
+    {
+        return hasTriggered;
+    }
+
+    public void RestoreCheckpointState(bool triggered)
+    {
+        hasTriggered = triggered;
+    }
+
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (!other.CompareTag("Player") || (triggerOnlyOnce && hasTriggered))
